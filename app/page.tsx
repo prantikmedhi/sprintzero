@@ -7,7 +7,7 @@ import { CodeTabs } from '@/components/CodeTabs';
 import { Mark } from '@/components/Logo';
 import { Arrow, Eye, Target, Receipt, Shuffle, Server, Scale, Github } from '@/components/Icons';
 import { QUICK } from '@/lib/code';
-import { GITHUB } from '@/lib/nav';
+import { DOCS } from '@/lib/nav';
 import { HeroScene } from '@/components/HeroSceneLazy';
 
 const TRUST = [
@@ -138,7 +138,7 @@ export default function Home() {
           <SplitHeading className="h-l">Find out what your easy traffic costs you.</SplitHeading>
           <p className="lede" data-reveal>Point SprintZero at a day of your own logs and it will tell you, before you route a single live request.</p>
           <div className="hero-cta" data-reveal>
-            <a className="btn btn-ink" href={GITHUB}><Github /> Read the docs</a>
+            <a className="btn btn-ink" href={DOCS}><Github /> Read the docs</a>
             <Link className="btn btn-ghost" href="/calculator/">Open the calculator <Arrow /></Link>
           </div>
         </div>

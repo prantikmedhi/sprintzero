@@ -1,5 +1,5 @@
 export const SITE = {
-  url: 'https://sprintzero.space',
+  url: 'https://app.sprintzero.space',
   name: 'SprintZero',
   title: 'SprintZero — the open-source LLM router',
   description:
@@ -12,5 +12,4 @@ export const PAGES = [
   { path: '/quickstart/', title: 'Quickstart', priority: 0.9 },
   { path: '/calculator/', title: 'Savings calculator', priority: 0.8 },
   { path: '/trust/', title: 'Trust', priority: 0.7 },
-  { path: '/brand/', title: 'Brand', priority: 0.5 },
 ];

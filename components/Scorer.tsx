@@ -3,16 +3,16 @@ import { useState } from 'react';
 import { animate, motion, useMotionValue, useTransform } from 'framer-motion';
 import { useEffect } from 'react';
 
-const W = { length: 0.2, tools: 0.25, code: 0.3, tier: 0.25 } as const;
+const W = { length: 0.2, tools: 0.15, code: 0.25, reasoning: 0.2, tier: 0.15, turns: 0.05 } as const;
 type F = Record<keyof typeof W, number>;
 
 const REQS: { id: string; title: string; meta: string; f: F }[] = [
-  { id: 'a', title: 'Summarise this ticket', meta: '180 tokens · no tools · free tier', f: { length: 0.08, tools: 0, code: 0, tier: 0.1 } },
-  { id: 'b', title: 'Draft a reply with order lookup', meta: '900 tokens · 1 tool · pro tier', f: { length: 0.3, tools: 0.5, code: 0.1, tier: 0.5 } },
-  { id: 'c', title: 'Explain this 300-line diff', meta: '3.1k tokens · no tools · pro tier', f: { length: 0.55, tools: 0, code: 0.7, tier: 0.5 } },
-  { id: 'd', title: 'Refactor 2,000 lines of auth middleware', meta: '22k tokens · 3 tools · enterprise', f: { length: 0.95, tools: 0.8, code: 1, tier: 1 } },
+  { id: 'a', title: 'Summarise this ticket', meta: '180 tokens · no tools · free tier', f: { length: 0.15, tools: 0, code: 0, reasoning: 0, tier: 0, turns: 0.08 } },
+  { id: 'b', title: 'Draft a reply with order lookup', meta: '900 tokens · 1 tool · free tier', f: { length: 0.34, tools: 0.55, code: 0, reasoning: 0, tier: 0, turns: 0.17 } },
+  { id: 'c', title: 'Explain this 300-line diff', meta: '3.1k tokens · no tools · free tier', f: { length: 0.62, tools: 0, code: 1, reasoning: 0, tier: 0, turns: 0.08 } },
+  { id: 'd', title: 'Refactor 2,000 lines of auth middleware', meta: '22k tokens · 3 tools · enterprise', f: { length: 1, tools: 0.95, code: 1, reasoning: 1, tier: 1, turns: 0.08 } },
 ];
-const LABEL: Record<keyof F, string> = { length: 'Length', tools: 'Tools', code: 'Code', tier: 'Customer tier' };
+const LABEL: Record<keyof F, string> = { length: 'Length', tools: 'Tools', code: 'Code', reasoning: 'Reasoning words', tier: 'Customer tier', turns: 'Turns' };
 
 function Num({ value }: { value: number }) {
   const mv = useMotionValue(value);
@@ -23,7 +23,7 @@ function Num({ value }: { value: number }) {
 
 export function Scorer() {
   const [sel, setSel] = useState('c');
-  const [cut, setCut] = useState(0.55);
+  const [cut, setCut] = useState(0.2);
   const r = REQS.find((x) => x.id === sel)!;
   const score = (Object.keys(W) as (keyof F)[]).reduce((s, k) => s + W[k] * r.f[k], 0);
   const frontier = score >= cut;
@@ -38,7 +38,7 @@ export function Scorer() {
             <span>{x.meta}</span>
           </button>
         ))}
-        <p className="note">Example requests and illustrative weights. Your eval set tunes the real ones.</p>
+        <p className="note">Example requests, scored with the router’s default weights and threshold. `sprintzero tune` fits the threshold to your eval set.</p>
       </div>
       <div className="panel score-out">
         {(Object.keys(W) as (keyof F)[]).map((k) => (

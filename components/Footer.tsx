@@ -23,7 +23,7 @@ export function Footer() {
           </div>
           <div>
             <h4>License</h4>
-            <ul><li><a href={`${GITHUB}/blob/main/LICENSE`}>MIT</a></li><li><span className="body-s">sprintzero.space</span></li></ul>
+            <ul><li><a href={`${GITHUB}/blob/main/LICENSE`}>MIT</a></li><li><a href="https://pypi.org/project/sprintzero/">PyPI</a></li></ul>
           </div>
         </div>
         <div className="ft-big" aria-hidden>sprint<span className="z">zero</span></div>

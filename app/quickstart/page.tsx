@@ -27,10 +27,11 @@ const RUN = [
   { id: 'cli', label: 'CLI', file: 'shell', code: `export OPENAI_API_KEY=sk-...
 sprintzero serve --port 8080«hl»
 
-# → listening on http://localhost:8080/v1` },
+# → listening on http://127.0.0.1:8080/v1   dashboard: http://127.0.0.1:8080/` },
   { id: 'docker', label: 'Docker', file: 'shell', code: `docker run -p 8080:8080 \\
   -e OPENAI_API_KEY=sk-... \\
-  sprintzero/router«hl»` },
+  -v sprintzero:/data \\
+  ghcr.io/prantikmedhi/sprintzero«hl»` },
 ];
 
 const MEASURE = [
@@ -108,7 +109,7 @@ export default function Quickstart() {
             <Step n={6} id="live" title="Go live, safely">
               <p>Override a single call with <code className="inl">force_model</code>, or pin everything to the frontier model with the kill switch.</p>
               <CodeTabs tabs={LIVE} group="live" />
-              <div className="callout"><Info /><span>CLI commands and flags on this page are examples. The README in the repository is the full reference.</span></div>
+              <div className="callout"><Info /><span>Every command has <code className="inl">--help</code>. The router README is the full reference for config, CLI and HTTP endpoints.</span></div>
               <div style={{ marginTop: 32 }}><Link className="btn btn-ink" href="/calculator/">Estimate your savings <Arrow /></Link></div>
             </Step>
           </div>

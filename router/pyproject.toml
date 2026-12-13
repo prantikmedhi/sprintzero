@@ -1,0 +1,56 @@
+[build-system]
+requires = ["hatchling>=1.18"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sprintzero"
+dynamic = ["version"]
+description = "Open-source LLM router: sends each request to the cheapest model that can answer it. OpenAI-compatible."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "SprintZero" }]
+keywords = ["llm", "router", "openai", "gateway", "inference", "cost", "proxy"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Internet :: Proxy Servers",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Framework :: AsyncIO",
+]
+dependencies = [
+  "httpx>=0.25",
+  "starlette>=0.27",
+  "uvicorn>=0.23",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-asyncio>=0.21", "openai>=1.30", "build", "twine"]
+
+[project.scripts]
+sprintzero = "sprintzero.cli:main"
+
+[project.urls]
+Homepage = "https://app.sprintzero.space"
+Documentation = "https://app.sprintzero.space/quickstart/"
+Source = "https://github.com/prantikmedhi/sprintzero"
+Issues = "https://github.com/prantikmedhi/sprintzero/issues"
+
+[tool.hatch.version]
+path = "src/sprintzero/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sprintzero"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/sprintzero", "tests", "README.md", "LICENSE", "pyproject.toml"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
