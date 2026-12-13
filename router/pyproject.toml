@@ -9,7 +9,7 @@ description = "Open-source LLM router: sends each request to the cheapest model 
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "SprintZero" }]
 keywords = ["llm", "router", "openai", "gateway", "inference", "cost", "proxy"]
 classifiers = [

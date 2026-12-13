@@ -12,7 +12,7 @@ SprintZero is an open-source, OpenAI-compatible LLM router: point any OpenAI cli
 pip install sprintzero
 ```
 
-Requires Python 3.9 or newer. Dependencies: httpx, starlette, uvicorn, pyyaml.
+Requires Python 3.10 or newer. Dependencies: httpx, starlette, uvicorn, pyyaml.
 
 ## Quickstart (60 seconds)
 
