@@ -2,7 +2,12 @@ import type { Metadata } from 'next';
 import { SplitHeading } from '@/components/SplitHeading';
 import { Calculator } from '@/components/Calculator';
 
-export const metadata: Metadata = { title: 'Savings calculator' };
+export const metadata: Metadata = {
+  title: 'Savings calculator',
+  description: 'Estimate what LLM routing saves from your own traffic, token counts and model prices.',
+  alternates: { canonical: '/calculator/' },
+  openGraph: { title: 'Savings calculator · SprintZero', description: 'Estimate what LLM routing saves from your own traffic, token counts and model prices.', url: '/calculator/' },
+};
 
 export default function CalcPage() {
   return (

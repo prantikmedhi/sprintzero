@@ -3,7 +3,12 @@ import { SplitHeading } from '@/components/SplitHeading';
 import { Mark } from '@/components/Logo';
 import { Swatches } from '@/components/Swatches';
 
-export const metadata: Metadata = { title: 'Brand' };
+export const metadata: Metadata = {
+  title: 'Brand',
+  description: 'The SprintZero mark, palette, sizes, clear space and usage rules.',
+  alternates: { canonical: '/brand/' },
+  openGraph: { title: 'Brand · SprintZero', description: 'The SprintZero mark, palette, sizes, clear space and usage rules.', url: '/brand/' },
+};
 
 function Word({ size, ring, route }: { size: number; ring: string; route: string }) {
   return (

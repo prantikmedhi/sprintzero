@@ -7,7 +7,12 @@ import { Toc } from '@/components/Toc';
 import { Arrow, Info } from '@/components/Icons';
 import { QUICK } from '@/lib/code';
 
-export const metadata: Metadata = { title: 'Quickstart' };
+export const metadata: Metadata = {
+  title: 'Quickstart',
+  description: 'Install SprintZero, run it beside your app, change the base URL, and measure savings before routing live traffic.',
+  alternates: { canonical: '/quickstart/' },
+  openGraph: { title: 'Quickstart · SprintZero', description: 'Install SprintZero, run it beside your app, change the base URL, and measure savings before routing live traffic.', url: '/quickstart/' },
+};
 
 const TOC = [
   { id: 'install', label: 'Install' },

@@ -1,0 +1,25 @@
+# SprintZero
+
+> SprintZero is an open-source (MIT) LLM router. It sits in front of your models and sends each request to the cheapest model that can actually answer it. It speaks the OpenAI chat completions API, so adopting it means changing one line: the base URL.
+
+Key facts:
+- Install: `pip install sprintzero`. Also runs as a single self-hostable container.
+- Integration: point any OpenAI-compatible client at `http://localhost:8080/v1` and set `model="auto"`. Name a model instead to bypass routing.
+- Routing overhead is under 50 ms by design: requests are scored from features already in the request (length, tools, code, customer tier) with no model call.
+- Modes: direct (score, then call one model) and cascade (small model answers first; if the answer fails your bar, the request escalates to the frontier model).
+- Every request is logged with its features, model, tokens, cost, what it would have cost on the frontier model, and latency.
+- Safety: shadow mode, tuning against your own labelled eval set, provider failover, a per-request `force_model` override and a global kill switch.
+- `resp.model` reports which model answered; `resp.usage.cost_usd` reports what it cost.
+
+## Pages
+
+- [Home](https://sprintzero.space/): overview, traffic-mix explainer and quickstart snippet
+- [How it works](https://sprintzero.space/how-it-works/): scoring, direct vs cascade routing, the trace table, escape hatches
+- [Quickstart](https://sprintzero.space/quickstart/): install, run, point your client, measure, tune, go live
+- [Savings calculator](https://sprintzero.space/calculator/): estimate savings from your own traffic and prices
+- [Trust](https://sprintzero.space/trust/): shadow mode, eval sets, cost accounting, failover, self-hosted vs hosted
+- [Brand](https://sprintzero.space/brand/): logo, palette and usage rules
+
+## Source
+
+- [GitHub repository](https://github.com/sprintzero/router): code, README and full CLI reference

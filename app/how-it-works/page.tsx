@@ -6,7 +6,12 @@ import { Modes } from '@/components/Modes';
 import { CodeTabs } from '@/components/CodeTabs';
 import { Arrow } from '@/components/Icons';
 
-export const metadata: Metadata = { title: 'How it works' };
+export const metadata: Metadata = {
+  title: 'How it works',
+  description: 'How SprintZero scores each request in under 50 ms, routes it directly or through a cascade, and logs what every call cost.',
+  alternates: { canonical: '/how-it-works/' },
+  openGraph: { title: 'How it works · SprintZero', description: 'How SprintZero scores each request in under 50 ms, routes it directly or through a cascade, and logs what every call cost.', url: '/how-it-works/' },
+};
 
 const TRACE = [
   { t: '14:02:11.204', req: 'Summarise this ticket', s: 0.04, m: 'small', tok: '412', cost: '$0.0001', would: '$0.0024', lat: '38 ms' },

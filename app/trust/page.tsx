@@ -4,7 +4,12 @@ import { SplitHeading } from '@/components/SplitHeading';
 import { Arrow, Eye, Target, Receipt, Shuffle, Server, Scale, Tick, Github } from '@/components/Icons';
 import { GITHUB } from '@/lib/nav';
 
-export const metadata: Metadata = { title: 'Trust' };
+export const metadata: Metadata = {
+  title: 'Trust',
+  description: 'Shadow mode, your own eval set, per-request cost, provider failover, self-hosting and an MIT licence.',
+  alternates: { canonical: '/trust/' },
+  openGraph: { title: 'Trust · SprintZero', description: 'Shadow mode, your own eval set, per-request cost, provider failover, self-hosting and an MIT licence.', url: '/trust/' },
+};
 
 const PARTS = [
   { icon: Eye, title: 'Shadow mode', body: 'Route for real while also calling the frontier model, and compare. Turn routing on only once the diff is boring.' },
