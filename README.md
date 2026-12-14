@@ -6,7 +6,7 @@ This repository holds two separate things:
 
 | Path | What | Docs |
 |---|---|---|
-| `/` (root) | The marketing website, a Next.js app deployed on Vercel at https://app.sprintzero.space | This file |
+| `/` (root) | The marketing website, a Next.js app deployed on Vercel at https://www.sprintzero.space | This file |
 | [`router/`](router/) | The SprintZero router itself: an open-source (MIT), OpenAI-compatible LLM router published to PyPI as `sprintzero` | [router/README.md](router/README.md), [router/CHANGELOG.md](router/CHANGELOG.md) |
 
 The two do not share code or build steps. Vercel deployments exclude `router/` (see `.vercelignore`); the router has its own CI (`.github/workflows/router-ci.yml`) and release workflow (`.github/workflows/router-release.yml`, triggered by `router-v*` tags, which publishes to PyPI and `ghcr.io/prantikmedhi/sprintzero`).

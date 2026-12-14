@@ -2,7 +2,7 @@
 
 SprintZero is an open-source, OpenAI-compatible LLM router: point any OpenAI client at it, send `model="auto"`, and each request goes to the cheapest model tier that its difficulty score says can answer it. It runs as a local proxy, reads cheap features from the request before any model is called, prices every call, and records a trace you can inspect from a dashboard or the CLI.
 
-- Website: https://app.sprintzero.space
+- Website: https://www.sprintzero.space
 - Source: https://github.com/prantikmedhi/sprintzero (the router lives in `router/`)
 - License: MIT
 

@@ -15,11 +15,11 @@ Key facts:
 
 ## Pages
 
-- [Home](https://app.sprintzero.space/): overview, traffic-mix explainer and quickstart snippet
-- [How it works](https://app.sprintzero.space/how-it-works/): scoring, direct vs cascade routing, the trace table, escape hatches
-- [Quickstart](https://app.sprintzero.space/quickstart/): install, run, point your client, measure, tune, go live
-- [Savings calculator](https://app.sprintzero.space/calculator/): estimate savings from your own traffic and prices
-- [Trust](https://app.sprintzero.space/trust/): shadow mode, eval sets, cost accounting, failover, self-hosted vs hosted
+- [Home](https://www.sprintzero.space/): overview, traffic-mix explainer and quickstart snippet
+- [How it works](https://www.sprintzero.space/how-it-works/): scoring, direct vs cascade routing, the trace table, escape hatches
+- [Quickstart](https://www.sprintzero.space/quickstart/): install, run, point your client, measure, tune, go live
+- [Savings calculator](https://www.sprintzero.space/calculator/): estimate savings from your own traffic and prices
+- [Trust](https://www.sprintzero.space/trust/): shadow mode, eval sets, cost accounting, failover, self-hosted vs hosted
 
 ## Source
 

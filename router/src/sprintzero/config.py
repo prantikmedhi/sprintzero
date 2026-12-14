@@ -276,7 +276,7 @@ def load_config(path: Optional[str] = None) -> Config:
 
 
 TEMPLATE = """\
-# SprintZero configuration. Docs: https://app.sprintzero.space/quickstart/
+# SprintZero configuration. Docs: https://www.sprintzero.space/quickstart/
 # ${VAR} reads an environment variable; ${VAR:-default} supplies a default.
 
 providers:

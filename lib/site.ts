@@ -1,5 +1,5 @@
 export const SITE = {
-  url: 'https://app.sprintzero.space',
+  url: 'https://www.sprintzero.space',
   name: 'SprintZero',
   title: 'SprintZero — the open-source LLM router',
   description:

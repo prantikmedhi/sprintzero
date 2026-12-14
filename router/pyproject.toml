@@ -37,8 +37,8 @@ dev = ["pytest>=7", "pytest-asyncio>=0.21", "openai>=1.30", "build", "twine"]
 sprintzero = "sprintzero.cli:main"
 
 [project.urls]
-Homepage = "https://app.sprintzero.space"
-Documentation = "https://app.sprintzero.space/quickstart/"
+Homepage = "https://www.sprintzero.space"
+Documentation = "https://www.sprintzero.space/quickstart/"
 Source = "https://github.com/prantikmedhi/sprintzero"
 Issues = "https://github.com/prantikmedhi/sprintzero/issues"
 
